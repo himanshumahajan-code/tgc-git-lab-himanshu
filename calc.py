@@ -14,3 +14,7 @@ def divide(a, b):
 
 def wrong_calculation(a, b):
     return a + b + 100
+
+
+def square(a):
+    return a * a
