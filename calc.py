@@ -11,6 +11,3 @@ def divide(a, b):
     return a / b
 
 # Calculator supports basic arithmetic operations
-
-def wrong_calculation(a, b):
-    return a + b + 100
